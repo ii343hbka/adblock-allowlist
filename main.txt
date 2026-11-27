@@ -1,0 +1,5 @@
+cdn.jsdelivr.net
+raw.githubusercontent.com
+notifications.googleapis.com
+metapix.sentry.io
+sentry.io
