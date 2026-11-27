@@ -2,4 +2,5 @@ cdn.jsdelivr.net
 raw.githubusercontent.com
 notifications.googleapis.com
 metapix.sentry.io
+sentry-cdn.com
 sentry.io
